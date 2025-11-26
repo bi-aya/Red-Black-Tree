@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1763663820 source:c:\users\hp\desktop\poo avancée et design patterns\red-black tree\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
